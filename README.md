@@ -130,12 +130,12 @@ flowchart LR
 | Publicaciones en el catálogo de Escriba | 122 |
 | Autores de la Marca catalogados | 88 |
 | Aventuras en el buscador | 85 |
-| Libros registrados por los usuarios | 2.085 |
+| Libros registrados por los usuarios | 2.087 |
 | Tests en CI de Escriba | 242 |
 | Coste de infraestructura | 0 € |
 <!-- /AUTO:stats -->
 
-<sub>Actualizado automáticamente: <!-- AUTO:date -->2026-12-13<!-- /AUTO:date --></sub>
+<sub>Actualizado automáticamente: <!-- AUTO:date -->2026-12-16<!-- /AUTO:date --></sub>
 
 <div align="center">
 
